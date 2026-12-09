@@ -416,6 +416,15 @@ button[aria-label="Marketplace"]
 .encore-dark-theme .encore-bright-accent-set {
   --background-highlight: var(--spice-button) !important;
 }
+
+/* move overlapping text in nowPlayingView */
+.main-nowPlayingView-contextItemInfo {
+  margin-top: 50px;
+}
+
+#Desktop_PanelContainer_Id .main-nowPlayingView-mainContainerV2 div:has(> div > [aria-label="Loading"]) {
+  display: none !important;
+}
 '''
 preview = ""
 
