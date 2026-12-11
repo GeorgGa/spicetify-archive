@@ -348,7 +348,7 @@ preview = ""
 title = "Change-color-of-profile-switcher"
 description = "Changed from the default green to grey to blend in with the other icons."
 code = '''
-span.e-10451-text.encore-text-body-small-bold.aAaVRma6hMYX3VTJ{
+#global-nav-bar > div.main-globalNav-contentRight > div.link-subtle.main-topBar-topbarContentRight > button > span {
   background-color: var(--text-subdued) !important;
 }
 '''
@@ -387,6 +387,10 @@ code = '''
     background-color: var(--spice-sidebar);
 }
 
+/* add background tint on the top bar when  playlist is scrolled */
+.main-topBar-container {
+    background-color: var(--background-base);
+}
 
 /* align the rows on the homepage to the existing elements with padding on the sides */
 /* using just .search-searchCategory-contentArea  would apply it to other elements too ,but has no visible side effects and would therefore also suitable */
