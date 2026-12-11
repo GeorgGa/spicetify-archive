@@ -44,13 +44,13 @@
   {
     "title": "Change-color-of-profile-switcher",
     "description": "Changed from the default green to grey to blend in with the other icons.",
-    "code": "span.e-10451-text.encore-text-body-small-bold.aAaVRma6hMYX3VTJ{background-color: var(--text-subdued) !important}",
+    "code": "#global-nav-bar > div.main-globalNav-contentRight > div.link-subtle.main-topBar-topbarContentRight > button > span{background-color: var(--text-subdued) !important}",
     "preview": ""
   },
   {
     "title": "Sleek-Theme-Enhancements",
     "description": "Custom edits to the 'Sleek' theme found in the marketplace to fit the overall style a bit better. (Might fit other themes as well)",
-    "code": ".main-entityHeader-headerText > span:first-child{border: none !important;padding: 0 !important}.main-actionBar-ActionBar::before{content: \"\";position: absolute;top: 0;left: 50%;transform: translateX(-50%);width: calc(100% - 2 * var(--content-spacing));max-width: var(--content-max-width);height: 1px;background: var(--background-tinted-base)}.main-globalNav-searchInputContainer .main-topBar-searchBar{background: var(--background-elevated-highlight)}.main-home-filterChipsSection.fzMaM8folMIckYG2:after{background-color: var(--spice-sidebar)}.search-searchCategory-contentArea.XtiGtrj_ysgd8Bmv.CsidsUzBet0_Mp5i{margin-left: 0;margin-right: 0}.CDyHWsKVsLAC4HFx .main-home-content{--carousel-start-chevron-gradient: var(--spice-shadow);--carousel-end-chevron-gradient: var(--spice-shadow)}#album-art-overlay{z-index:5}button[aria-label=\"Marketplace\"]{color: currentColor !important}.encore-dark-theme .encore-bright-accent-set{--background-highlight: var(--spice-button) !important}.main-nowPlayingView-contextItemInfo{margin-top:50px}#Desktop_PanelContainer_Id .main-nowPlayingView-mainContainerV2 div:has(> div > [aria-label=\"Loading\"]){display:none!important}",
+    "code": ".main-entityHeader-headerText > span:first-child{border: none !important;padding: 0 !important}.main-actionBar-ActionBar::before{content: \"\";position: absolute;top: 0;left: 50%;transform: translateX(-50%);width: calc(100% - 2 * var(--content-spacing));max-width: var(--content-max-width);height: 1px;background: var(--background-tinted-base)}.main-globalNav-searchInputContainer .main-topBar-searchBar{background: var(--background-elevated-highlight)}.main-home-filterChipsSection.fzMaM8folMIckYG2:after{background-color: var(--spice-sidebar)}.main-topBar-container{background-color: var(--background-base)}.search-searchCategory-contentArea.XtiGtrj_ysgd8Bmv.CsidsUzBet0_Mp5i{margin-left: 0;margin-right: 0}.CDyHWsKVsLAC4HFx .main-home-content{--carousel-start-chevron-gradient: var(--spice-shadow);--carousel-end-chevron-gradient: var(--spice-shadow)}#album-art-overlay{z-index:5}button[aria-label=\"Marketplace\"]{color: currentColor !important}.encore-dark-theme .encore-bright-accent-set{--background-highlight: var(--spice-button) !important}.main-nowPlayingView-contextItemInfo{margin-top:50px}#Desktop_PanelContainer_Id .main-nowPlayingView-mainContainerV2 div:has(> div > [aria-label=\"Loading\"]){display:none!important}",
     "preview": ""
   },
   {
